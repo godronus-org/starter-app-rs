@@ -36,9 +36,9 @@ checksum = "00d174d5400e5e8fd687ad1049e2f578285fa914201b1af7e8b112a4546bd826"
 
 [[package]]
 name = "fastedge"
-version = "0.4.5"
+version = "0.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d1da4e06c32d7150cc07f3d7ee843ba5076a68b76a06c9cc6bc5f634bc5e768e"
+checksum = "b1acf39f7f63a8cadd37d7ddf36f0983719890f0ec4839528df2b3aee784f767"
 dependencies = [
  "bytes",
  "fastedge-derive",
@@ -50,9 +50,9 @@ dependencies = [
 
 [[package]]
 name = "fastedge-derive"
-version = "0.4.5"
+version = "0.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5fb8f105b46194b636fc598904b34f3653a0308fd5bf90996cb817fd3cf43af5"
+checksum = "367ed561480070ee5732dcbc890561ac090d07d5452e1a20eba6224f346f0cfd"
 dependencies = [
  "proc-macro2",
  "quote",
